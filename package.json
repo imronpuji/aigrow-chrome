@@ -1,0 +1,30 @@
+{
+  "name": "ai-grow-assistant-chrome-extension",
+  "version": "1.0.0",
+  "description": "Aigrow Assistant AI Chrome Extension - Your personal AI assistant powered by Aigrow.id",
+  "main": "background/service-worker.js",
+  "scripts": {
+    "build": "echo 'No build process needed for this extension'",
+    "test": "echo 'No tests specified'",
+    "lint": "echo 'No linting configured'"
+  },
+  "keywords": [
+    "chrome-extension",
+    "ai-assistant",
+    "aigrow",
+    "chatbot",
+    "browser-extension"
+  ],
+  "author": "Aigrow Team",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/imronpuji/aigrow-chrome-extension"
+  },
+  "bugs": {
+    "url": "https://github.com/imronpuji/aigrow-chrome-extension/issues"
+  },
+  "homepage": "https://github.com/imronpuji/aigrow-chrome-extension#readme",
+  "devDependencies": {},
+  "dependencies": {}
+}

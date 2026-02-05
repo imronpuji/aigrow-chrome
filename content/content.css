@@ -1,0 +1,150 @@
+/* Content script styles for AI Grow Assistant - Isolated */
+
+/* Floating button styles - Completely isolated from website CSS */
+#ai-grow-floating-button {
+  all: initial !important;
+  position: fixed !important;
+  z-index: 2147483647 !important; /* Maximum z-index */
+  background: white !important;
+  border: 1px solid #e0e0e0 !important;
+  border-radius: 8px !important;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15) !important;
+  padding: 8px !important;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif !important;
+  font-size: 14px !important;
+  max-width: 300px !important;
+  display: none !important;
+  pointer-events: auto !important;
+  box-sizing: border-box !important;
+  margin: 0 !important;
+  line-height: 1.4 !important;
+  color: #333 !important;
+  isolation: isolate !important;
+}
+
+/* Reset all styles within floating button to prevent website CSS interference */
+#ai-grow-floating-button *,
+#ai-grow-floating-button *::before,
+#ai-grow-floating-button *::after {
+  all: unset !important;
+  box-sizing: border-box !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  font-size: 100% !important;
+  font: inherit !important;
+  vertical-align: baseline !important;
+  display: block !important;
+  background: transparent !important;
+  color: inherit !important;
+  text-decoration: none !important;
+  cursor: inherit !important;
+}
+
+/* Button styling - completely isolated from website CSS */
+#ai-grow-floating-button button {
+  all: unset !important;
+  display: inline-block !important;
+  background: #007bff !important;
+  color: white !important;
+  border: none !important;
+  border-radius: 4px !important;
+  padding: 6px 12px !important;
+  font-size: 12px !important;
+  font-weight: 500 !important;
+  font-family: inherit !important;
+  line-height: 1.2 !important;
+  cursor: pointer !important;
+  transition: background-color 0.2s ease !important;
+  text-align: center !important;
+  vertical-align: middle !important;
+  user-select: none !important;
+  -webkit-user-select: none !important;
+  -moz-user-select: none !important;
+  -ms-user-select: none !important;
+  box-sizing: border-box !important;
+  margin: 0 !important;
+  outline: none !important;
+}
+
+#ai-grow-floating-button button:hover {
+  background: #0056b3 !important;
+}
+
+/* Text highlighting styles */
+.ai-grow-highlight {
+  background: #fff3cd !important;
+  padding: 2px 4px !important;
+  border-radius: 3px !important;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1) !important;
+}
+
+/* Overlay styles for better visibility */
+.ai-grow-overlay {
+  position: fixed !important;
+  top: 0 !important;
+  left: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  background: rgba(0, 0, 0, 0.1) !important;
+  z-index: 9999 !important;
+  pointer-events: none !important;
+}
+
+/* Animation for floating button */
+@keyframes ai-grow-slide-in {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+#ai-grow-floating-button.show {
+  animation: ai-grow-slide-in 0.2s ease-out !important;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  #ai-grow-floating-button {
+    max-width: 250px !important;
+    font-size: 12px !important;
+  }
+}
+
+/* Dark mode support */
+@media (prefers-color-scheme: dark) {
+  #ai-grow-floating-button {
+    background: #2d3748 !important;
+    border-color: #4a5568 !important;
+    color: #e2e8f0 !important;
+  }
+  
+  #ai-grow-floating-button button {
+    background: #3182ce !important;
+  }
+  
+  #ai-grow-floating-button button:hover {
+    background: #2c5282 !important;
+  }
+}
+
+/* Ensure the floating button doesn't interfere with page layout */
+#ai-grow-floating-button {
+  position: fixed !important;
+  pointer-events: auto !important;
+  user-select: none !important;
+  -webkit-user-select: none !important;
+  -moz-user-select: none !important;
+  -ms-user-select: none !important;
+}
+
+/* Hide floating button on print */
+@media print {
+  #ai-grow-floating-button {
+    display: none !important;
+  }
+}
